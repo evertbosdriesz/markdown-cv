@@ -100,6 +100,11 @@ C, C++ (It's been a while) -->
 
 ### Key
 
+**T. Stohn**, **N.D. van de Brug**, **A. Theodosiadou**, B. Thijssen, K. Jastrzebski, L.F.A. Wessels, and **E. Bosdriesz**, “ESGI: Efficient Splitting of Generic Indices in Single-Cell Sequencing Data.” *Briefings in Bioinformatics*, *27*(6): bbag631. doi:[10.1093/bib/bbag631](https://doi.org/10.1093/bib/bbag631), 2026.<br>
+*Preprocessing framework for single-cell sequencing experiments with flexible barcode designs, supporting variable-length barcodes and complex indexing schemes unsupported by conventional pipelines.*<br>
+<i class="fab fa-github"></i> <a href="https://github.com/tstohn/ESGI"> Code </a> -
+<a href="https://tstohn.github.io/ESGI.documentation"> Documentation </a>
+
 N. Kramer, R. van Eijl, **T. Stohn**, S. Tanis, L.F.A. Wessels, **E. Bosdriesz<sup>#</sup>**, and K.W. Mulder<sup>#</sup>. “Cell-State Specific Drug-Responses Are Associated with Differences in Signaling Network Wiring.” *Molecular & Cellular Proteomics* doi:[10.1016/j.mcpro.2026.101529](https://doi.org/10.1016/j.mcpro.2026.101529), 2026.<br>
 *Shows that both the the response of signaling proteins and the interactions between proteins depend on cell-state*
 <i class="fab fa-github"></i> <a href="https://github.com/evertbosdriesz/scIDseq-CNR”"> Code </a>
@@ -133,15 +138,11 @@ doi:[10.1074/mcp.RA117.000486](https://doi.org/10.1074/mcp.RA117.000486), 2018.<
 *FEBS Journal*, *282*(10):2029-2044. doi:[10.1111/febs.13258](https://doi.org/10.1111/febs.13258), 2015.<br>
 *Uses mechanistic, minimal models to understand the design principles of how bacteria control their macromolecular composition*:
 <a href="https://jjj.bio.vu.nl/models/bosdriesz1/"><i class="fas fa-home"></i> model</a> -->
-### Preprints
-
-`2026`
-**T. Stohn**, **N.D. van de Brug**, **A. Theodosiadou**, B. Thijssen, K. Jastrzebski, L.F.A. Wessels, and **E. Bosdriesz**, “ESGI: Efficient Splitting of Generic Indices in Single-Cell Sequencing Data.” *bioRxiv* doi:[10.64898/2026.03.04.709594](https://doi.org/10.64898/2026.03.04.709594), 2026.<br>
-
-
 ### Peer-reviewed articles
 
 `2026`
+**T. Stohn**, **N.D. van de Brug**, **A. Theodosiadou**, B. Thijssen, K. Jastrzebski, L.F.A. Wessels, and **E. Bosdriesz**, “ESGI: Efficient Splitting of Generic Indices in Single-Cell Sequencing Data.” *Briefings in Bioinformatics*, *27*(6): bbag631. doi:[10.1093/bib/bbag631](https://doi.org/10.1093/bib/bbag631), 2026.<br>
+
 N. Kramer, R. van Eijl, **T. Stohn**, S. Tanis, L.F.A. Wessels, **E. Bosdriesz<sup>#</sup>**, and K.W. Mulder<sup>#</sup>. “Cell-State Specific Drug-Responses Are Associated with Differences in Signaling Network Wiring.” *Molecular & Cellular Proteomics* doi:[10.1016/j.mcpro.2026.101529](https://doi.org/10.1016/j.mcpro.2026.101529), 2026.<br>
 <a href=”https://github.com/evertbosdriesz/scIDseq-CNR”> Notebooks </a>
 
