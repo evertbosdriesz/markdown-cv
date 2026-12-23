@@ -138,6 +138,13 @@ doi:[10.1074/mcp.RA117.000486](https://doi.org/10.1074/mcp.RA117.000486), 2018.<
 *FEBS Journal*, *282*(10):2029-2044. doi:[10.1111/febs.13258](https://doi.org/10.1111/febs.13258), 2015.<br>
 *Uses mechanistic, minimal models to understand the design principles of how bacteria control their macromolecular composition*:
 <a href="https://jjj.bio.vu.nl/models/bosdriesz1/"><i class="fas fa-home"></i> model</a> -->
+
+### Preprints
+
+`2026`
+**T. Stohn**, M. Hancock, **E. Bosdriesz**, and L.F.A. Wessels, “Detecting Local Correlation Patterns in Single-Cell Data with LoCo.” *bioRxiv* doi:[10.64898/2026.12.21.775762](https://doi.org/10.64898/2026.12.21.775762), 2026.<br>
+<i class="fab fa-github"></i> <a href="https://github.com/tstohn/LoCo"> Code </a>
+
 ### Peer-reviewed articles
 
 `2026`
